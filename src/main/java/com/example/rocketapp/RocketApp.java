@@ -7,6 +7,6 @@ public class RocketApp {
     }
 
     public static String buildLaunchMessage(String rocketName) {
-        return "Launching dynamic rocket: " + rocketName + " -> mission control ready";
+        return "launching dynamic rocket: " + rocketName + " -> mission control ready";
     }
 }

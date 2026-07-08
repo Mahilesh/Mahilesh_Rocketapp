@@ -37,7 +37,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>com.example.rocketapp.RocketApp</mainClass>
+                            <mainClass>com.example.rocketapp.RocketHtmlServer</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
